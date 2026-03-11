@@ -1,0 +1,477 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    height: 70px;
+    background: linear-gradient(100deg,#CFB08E,#f3e7d6);
+}
+
+/* MENU */
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: #006666;
+    font-size: 18px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.menu li a:hover {
+    color: #ff6b6b;
+}
+
+/* SECCIÓN DERECHA */
+.right-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* BUSCADOR */
+.search-box input {
+    padding: 6px 12px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+/* LOGO */
+.logo {
+    font-size: 39px;
+    font-family: 'Pacifico', cursive;
+    letter-spacing: 1px;
+    font-weight: bold;
+    color: white;
+}
+.m{
+    
+    color: brown;
+    font-size: 49px;
+    font-family: 'Pacifico';
+}
+@font-face {
+    font-family: 'pacifico';
+    src: url("../font/Pacifico-Regular.ttf");
+}
+
+/* HERO */
+.hero {
+    height: 90vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+/* Oscurecer un poco la imagen */
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+/* Contenido encima de la capa oscura */
+.hero-content {
+    position: relative;
+    color: white;
+    max-width: 800px;
+    padding: 20px;
+}
+
+.hero-content h1 {
+    font-size: 36px;
+    margin-bottom: 30px;
+    line-height: 1.4;
+    justify-content: left;
+}
+
+/* BOTONES */
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.btn {
+    padding: 12px 30px;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 30px;
+    transition: 0.3s;
+    background: transparent;
+}
+
+/* Botón Recetas */
+.recetas {
+    border: 3px solid #ffd1dc;
+    color: #ffd1dc;
+}
+
+.recetas:hover {
+    background-color: #ffd1dc;
+    color: #333;
+}
+
+/* Botón Ubicación */
+.ubicacion {
+    border: 3px solid #b5ead7;
+    color: #b5ead7;
+}
+
+.ubicacion:hover {
+    background-color: #b5ead7;
+    color: #333;
+}
+/* HERO SLIDER */
+
+.hero{
+position:relative;
+overflow:hidden;
+}
+
+.hero-slider{
+position:absolute;
+width:100%;
+height:100%;
+top:0;
+left:0;
+z-index:-1;
+}
+
+/* CADA IMAGEN */
+
+.slide{
+position:absolute;
+width:100%;
+height:100%;
+background-size:cover;
+background-position:center;
+opacity:0;
+animation:fadeHero 15s infinite;
+}
+
+/* IMAGENES */
+
+.slide1{
+background-image:url('https://lh5.googleusercontent.com/proxy/NhqRxnF2rRw-agu6PaYUv6pTVXQeW_jlzmvLCJuyv8Qgf45GALPoME0oBHFv_WIm-2tKCRPNDGCK3CcSXu_UbQl6SgoS6Ymy8RpfeZ8aZmxTjZRt7QD3ac9kBkw7dThr3pj_kjQ');
+animation-delay:0s;
+}
+
+.slide2{
+background-image:url('https://lirp.cdn-website.com/aa64bbc2/dms3rep/multi/opt/17225-640w.jpg');
+animation-delay:5s;
+}
+
+.slide3{
+background-image:url('https://isu.edu.mx/wp-content/uploads/2021/08/Profesional-Asociado-en-Panaderia-y-Reposteria-Internacional.jpg');
+animation-delay:10s;
+}
+
+/* ANIMACION DESVANECIDO */
+
+@keyframes fadeHero{
+
+0%{
+opacity:0;
+}
+
+10%{
+opacity:1;
+}
+
+30%{
+opacity:1;
+}
+
+40%{
+opacity:0;
+}
+
+100%{
+opacity:0;
+}
+
+}
+/* TITULOS HERO */
+
+.hero-title{
+font-family: 'Pacifico', cursive;
+font-size:48px;
+}
+
+/* TITULOS DE SECCION */
+
+.section-title{
+font-family: 'Pacifico', cursive;
+}
+
+/* TITULOS DE TARJETAS */
+
+.card h3{
+font-family: 'Pacifico', cursive;
+}
+
+.quick-card h3{
+font-family: 'Pacifico', cursive;
+}
+
+.seller h4{
+font-family: 'Pacifico', cursive;
+}
+
+.history-text h3{
+font-family: 'Pacifico', cursive;
+}
+
+/* SECCIÓN DE COLUMNAS */
+.cards-section {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 60px 40px;
+    background-color: #f9f9f9;
+    flex-wrap: wrap;
+}
+
+/* TARJETAS */
+.card {
+    width: 300px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    font-size: 30px;
+    color: brown;
+}
+
+.card p {
+    font-size: 15px;
+    color: black; /* gris claro */
+    line-height: 1.6;
+}
+/* TITULOS DE SECCION */
+
+.section-title{
+text-align:center;
+margin-top:60px;
+margin-bottom:30px;
+color: brown;
+font-size:22px;
+font-weight:bold;
+}
+
+/* ACCESOS RAPIDOS */
+
+.quick-section{
+background:#ffcece;
+padding:40px;
+}
+
+.quick-container{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.quick-card{
+text-align:center;
+}
+
+.quick-card img{
+width:260px;
+height:180px;
+object-fit:cover;
+border-radius:10px;
+transition:0.3s;
+}
+
+.quick-card img:hover{
+transform:scale(1.05);
+}
+
+.quick-card h3{
+margin-top:10px;
+font-size:16px;
+color:#000000;
+}
+
+/* MAS VENDIDOS */
+
+.best-sellers{
+padding:50px;
+background:#ffffff;
+}
+
+.seller-container{
+display:flex;
+justify-content:center;
+gap:60px;
+flex-wrap:wrap;
+}
+
+.seller{
+text-align:center;
+}
+
+.seller img{
+width:180px;
+height:180px;
+object-fit:cover;
+border-radius:10px;
+}
+
+.seller h4{
+margin-top:10px;
+color:#a14c3c;
+}
+
+/* HISTORIA */
+
+.history{
+padding:60px;
+background:#ebe5e5;
+}
+
+.history-container{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:50px;
+flex-wrap:wrap;
+}
+
+.history-text{
+max-width:450px;
+color:#8a3b2e;
+}
+
+.history-text h3{
+margin-bottom:30px;
+font-size: 25px;
+}
+
+.history-text p{
+margin-bottom:15px;
+line-height:1.6;
+}
+
+.history-images img{
+width:120px;
+margin:5px;
+border-radius:10px;
+}
+/* FOOTER */
+.footer {
+    background-color: #222;
+    color: #eee;
+    padding: 50px 40px 20px 40px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-col h4 {
+    margin-bottom: 15px;
+    font-size: 18px;
+    color: #ffd1dc;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #bbb;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.footer-col ul li:hover {
+    color: #fff;
+}
+
+/* FORMULARIO */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 8px;
+    border: none;
+    border-radius: 4px;
+    outline: none;
+}
+
+.contact-form textarea {
+    resize: none;
+    height: 70px;
+}
+
+.contact-form button {
+    padding: 10px;
+    border: 2px solid #b5ead7;
+    background: transparent;
+    color: #b5ead7;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.contact-form button:hover {
+    background-color: #b5ead7;
+    color: #222;
+}
+
+/* COPYRIGHT */
+.copyright {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 14px;
+    color: #aaa;
+}

@@ -1,0 +1,196 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    height: 70px;
+    background: linear-gradient(100deg,#CFB08E,#f3e7d6);
+}
+
+/* MENU */
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: #006666;
+    font-size: 18px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.menu li a:hover {
+    color: #ff6b6b;
+}
+
+/* SECCIÓN DERECHA */
+.right-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* BUSCADOR */
+.search-box input {
+    padding: 6px 12px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+/* LOGO */
+.logo {
+    font-size: 39px;
+    font-family: 'Pacifico', cursive;
+    letter-spacing: 1px;
+    font-weight: bold;
+    color: white;
+}
+.m{
+    
+    color: brown;
+    font-size: 49px;
+    font-family: 'Pacifico';
+}
+@font-face {
+    font-family: 'pacifico';
+    src: url("../font/Pacifico-Regular.ttf");
+}
+/* SECCION PEDIDO */
+
+.pedido{
+background: linear-gradient(100deg,#CFB08E,#f3e7d6);
+padding:50px 80px;
+}
+
+.pedido h1{
+margin-bottom:30px;
+color:black;
+font-family: 'Pacifico';
+}
+@font-face {
+    font-family: 'pacifico';
+    src: url("../font/Pacifico-Regular.ttf");
+}
+
+/* FORMULARIO */
+
+.pedido-form{
+max-width:700px;
+}
+
+.campo{
+display:flex;
+flex-direction:column;
+margin-bottom:25px;
+}
+
+.campo label{
+margin-bottom:8px;
+font-size:16px;
+color:#333;
+}
+
+.campo input{
+padding:10px;
+border:1px solid #ccc;
+border-radius:6px;
+outline:none;
+}
+
+/* BOTON */
+
+.btn-enviar{
+margin-top:20px;
+padding:12px 40px;
+border:2px solid #006666;
+background:transparent;
+color:#006666;
+font-weight:bold;
+cursor:pointer;
+border-radius:20px;
+transition:0.3s;
+}
+
+.btn-enviar:hover{
+background:#006666;
+color:white;
+}
+/* CUADROS DE TEXTO*/
+.pedido-form{
+max-width:700px;
+margin:auto;
+}
+.campo label{
+font-weight:600;
+margin-bottom:6px;
+color:#444;
+}
+/* Color gris claro para el texto de ejemplo dentro de los inputs */
+.campo input::placeholder {
+    color: #b5b5b5;
+}
+
+/* Para textarea si usas uno después */
+.campo textarea::placeholder {
+    color: #b5b5b5;
+}
+/* FOOTER */
+.footer {
+    background-color: #222;
+    color: #eee;
+    padding: 50px 40px 20px 40px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-col h4 {
+    margin-bottom: 15px;
+    font-size: 18px;
+    color: #ffd1dc;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #bbb;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.footer-col ul li:hover {
+    color: #fff;
+}
+
+/* COPYRIGHT */
+.copyright {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 14px;
+    color: #aaa;
+}
